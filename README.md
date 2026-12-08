@@ -116,3 +116,22 @@ web search tool is available. A tool call works like this --> I decide a search 
 
 + Stage 4  Evaluation, red-teaming, safety testing, release→ weights frozen and deployed 
 
+22. Temperature: 
++ Recall that at each step the model outputs a probability for every possible next token. The model must then pick one token from this distribution. Temperature controls how it picks.
+
++ Temperature does not mean temperature literally.
+
++ Temperature is a parameter sent along with the request to the model.
+
++ Before the probabilities are finalized, the model's raw scores (called logits) are divided by the temperature value, then passed through a function called softmax that converts them into probabilities:
+probability = softmax(logits / temperature)
+
++ ![alt text](image.png)
++ ![alt text](image-1.png)
+
+22. Chosing next token methods: 
++ temperature
++ Top-k: only consider the k most likely tokens, ignore the rest.
++ Top-p (nucleus sampling): only consider the smallest set of tokens whose probabilities add up to p (for example 90%).
++ Max tokens: the maximum length of the reply.
++ Stop sequences: text that ends generation when produced.
