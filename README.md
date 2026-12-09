@@ -106,6 +106,8 @@ web search tool is available. A tool call works like this --> I decide a search 
 
 21. Model training process: 
 
++ LLM's are trained of hundreds and thousands of GPU's working together.
+
 + Stage 0  Prepare: choose architecture, collect and clean data, build tokenizer
 
 + Stage 1  Pre-training: predict the next token over trillions of tokens(loss → backpropagation → gradient descent, repeated endlessly) → knowledgeable BASE model that just continues text
@@ -124,10 +126,10 @@ web search tool is available. A tool call works like this --> I decide a search 
 + Temperature is a parameter sent along with the request to the model.
 
 + Before the probabilities are finalized, the model's raw scores (called logits) are divided by the temperature value, then passed through a function called softmax that converts them into probabilities:
-probability = softmax(logits / temperature)
+    + probability = softmax(logits / temperature)
 
-+ ![alt text](image.png)
-+ ![alt text](image-1.png)
++ ![alt text](images/image.png)
++ ![alt text](images/image-1.png)
 
 22. Chosing next token methods: 
 + temperature
@@ -135,3 +137,16 @@ probability = softmax(logits / temperature)
 + Top-p (nucleus sampling): only consider the smallest set of tokens whose probabilities add up to p (for example 90%).
 + Max tokens: the maximum length of the reply.
 + Stop sequences: text that ends generation when produced.
+
+
+## GPU's (Graphic Processing Units)
+
+1. It does the same operations on massive amounts of data at the same time parallely 
+
+2. ![alt text](images/image-2.png)
+
+3. A model with, say, 100 billion weights does on the order of hundreds of billions of multiply-adds for every single token it generates. A CPU would do these mostly one after another, very slowly. A GPU does thousands at the same time.
+
+4. GPU server : A GPU server is a collection of GPU's often 8 per machine.
+
+5. ![alt text](images/image-copy.png)
