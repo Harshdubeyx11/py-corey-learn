@@ -150,3 +150,22 @@ web search tool is available. A tool call works like this --> I decide a search 
 4. GPU server : A GPU server is a collection of GPU's often 8 per machine.
 
 5. ![alt text](images/image-copy.png)
+
+
+## Traing process
+
+1. parameters are also called weights which are numbers the model learns automatically from data.
+
+2. Hyperparameters: settings chosen by humans or a search algorithm before the run. The model never learns them.
+
++ Hyperparameters are required every where before each and every step (pretraining,finetuning,preference training). 
+
++ Common ones: learning rate, batch size, number of epochs or steps, warmup and learning-rate schedule, weight decay, dropout, optimizer settings, and architecture choices (layers, hidden size, attention heads, context length). For LoRA fine-tuning, add the LoRA rank.
+
++ Hyperparameter tuning means searching for the best settings, by testing on a validation set (data not used for training). Methods: manual, grid search, random search, Bayesian optimization. For very large models, teams tune on small proxy models and extrapolate with scaling laws, because full runs are too expensive to repeat.
+
+3. Fine-tuning : means taking an already pre-trained model and continuing to train it on a smaller, targeted dataset so its weights are adjusted to gain a specific skill, behavior, style, or domain knowledge.
+
+4. ![alt text](image.png)
+
+
