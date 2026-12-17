@@ -169,3 +169,27 @@ web search tool is available. A tool call works like this --> I decide a search 
 4. ![alt text](image.png)
 
 
+## UV and VENV
+
+1. UV is much faster than any venv because it is made in RUST language 
+
+2. So for different projects you used to have different venv and you had to install a particualr version you have to use in that venv for a particular project and all the required modules/libraries were put in a requirements.txt file which others had to run to install everything in pip 
++ this had a lot a problems 
+
+3. what uv does:
++ ![alt text](images/image-1x.png)
+
++ ![alt text](images/image-2x.png)
+
++ ![alt text](images/image-3x.png)
+
++ ![alt text](images/image-4x.png)
+
+
+## AI automation vs agentic workflow vs AI agent
+
+1. ![alt text](images/image-3xx.png)
+
+2. ![alt text](images/image-4xx.png)
+
+3. ![alt text](images/image-5xx.png)
