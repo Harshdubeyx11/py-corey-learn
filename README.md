@@ -166,7 +166,7 @@ web search tool is available. A tool call works like this --> I decide a search 
 
 3. Fine-tuning : means taking an already pre-trained model and continuing to train it on a smaller, targeted dataset so its weights are adjusted to gain a specific skill, behavior, style, or domain knowledge.
 
-4. ![alt text](image.png)
+4. ![alt text](images/image-finetuning.png)
 
 
 ## UV and VENV
@@ -193,3 +193,5 @@ web search tool is available. A tool call works like this --> I decide a search 
 2. ![alt text](images/image-4xx.png)
 
 3. ![alt text](images/image-5xx.png)
+
+4. 
