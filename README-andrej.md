@@ -13,3 +13,5 @@
 + generating the reply.
 
 4. ![alt text](images/image-6.png)
+
+5. ![alt text](images/image.png)
